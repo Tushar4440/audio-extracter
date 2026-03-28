@@ -49,6 +49,30 @@ python main.py
 - Click *Extract Audio*
 - Success message shows output file path
 
+## 🛠️ Build an EXE (Windows)
+1. Install PyInstaller:
+
+```bash
+pip install pyinstaller
+```
+
+2. Build with one-folder or one-file:
+
+- One-folder (easier debug):
+
+```bash
+pyinstaller --noconfirm --onedir --windowed main.py
+```
+
+- One-file (single executable):
+
+```bash
+pyinstaller --noconfirm --onefile --windowed main.py
+```
+
+3. Copy `outputs/` and ensure FFmpeg is installed on the target machine.
+4. Run `dist\main.exe` and use app as usual.
+
 ## ⚙️ Notes
 - `ffmpeg` must be installed and accessible in your OS PATH.
 - If no audio track is found, `Available Audio Tracks` remains empty.
